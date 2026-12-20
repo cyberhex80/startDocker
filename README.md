@@ -51,7 +51,7 @@ Al ejecutar el script, tu espacio de trabajo quedará organizado de forma limpia
 Clona este repositorio en tu máquina local y dale permisos de ejecución:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/cyberhex80/startDocker.git
 cd startDocker
 chmod +x startDocker.py
 ```
